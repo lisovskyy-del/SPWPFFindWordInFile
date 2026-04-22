@@ -1,0 +1,23 @@
+﻿<Window x:Class="SPWPFFindWordInFile.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SPWPFFindWordInFile"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <StackPanel>
+            <TextBlock HorizontalAlignment="Center" FontSize="20">Find Word in File</TextBlock>
+
+            <StackPanel HorizontalAlignment="Center" Orientation="Vertical">
+                <TextBlock HorizontalAlignment="Center" FontSize="15" Margin="5">Enter a word to search in a file:</TextBlock>
+                <TextBox x:Name="WordTextBox" Width="150"></TextBox>
+                <TextBlock HorizontalAlignment="Center" FontSize="15" Margin="5">Enter a path for a file:</TextBlock>
+                <TextBox x:Name="PathTextBox" Width="150"></TextBox>
+                <Button x:Name="ExecuteButton" Click="ExecuteButton_OnClick" Margin="0,5,0,0">Search</Button>
+            </StackPanel>
+        </StackPanel>
+
+    </Grid>
+</Window>
