@@ -38,6 +38,7 @@ namespace SPWPFFindWordInFile
                 !File.Exists(path))
             {
                 ErrorMessageBox();
+                return;
             }
 
             try
